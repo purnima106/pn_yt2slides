@@ -1,0 +1,11 @@
+MANIFEST.in
+README.md
+setup.cfg
+setup.py
+pn_yt2slides/__init__.py
+pn_yt2slides/downloader.py
+pn_yt2slides.egg-info/PKG-INFO
+pn_yt2slides.egg-info/SOURCES.txt
+pn_yt2slides.egg-info/dependency_links.txt
+pn_yt2slides.egg-info/requires.txt
+pn_yt2slides.egg-info/top_level.txt
